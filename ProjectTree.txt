@@ -1,0 +1,131 @@
+Folder PATH listing for volume ÊÕœ…  Œ“Ì‰ ÃœÌœ…
+Volume serial number is B89D-875B
+E:.
+?   Account.cs
+?   Accounts.cs
+?   App.config
+?   Building.cs
+?   Buildings Management.cs
+?   Buildings Management.Designer.cs
+?   Buildings Management.resx
+?   Buildings.cs
+?   DataSet1.Designer.cs
+?   DataSet1.xsc
+?   DataSet1.xsd
+?   DataSet1.xss
+?   Employee.cs
+?   EmployeeForm.cs
+?   EmployeeForm.Designer.cs
+?   EmployeeForm.resx
+?   Employees.cs
+?   FinancialTransaction.cs
+?   FinancialTransactions.cs
+?   FinancialTransactionsMangment.cs
+?   FinancialTransactionsMangment.Designer.cs
+?   FinancialTransactionsMangment.resx
+?   Form1.cs
+?   Form1.Designer.cs
+?   Form1.resx
+?   HousingDB.sql
+?   Model1.Context.cs
+?   Model1.Context.tt
+?   Model1.cs
+?   Model1.Designer.cs
+?   Model1.edmx
+?   Model1.edmx.diagram
+?   Model1.tt
+?   Notification.cs
+?   Notifications.cs
+?   packages.config
+?   Program.cs
+?   ProjectTree.txt
+?   ReportsForm.cs
+?   ReportsForm.Designer.cs
+?   ReportsForm.resx
+?   RequestForm.cs
+?   RequestForm.Designer.cs
+?   RequestForm.resx
+?   RequestManegerForm.cs
+?   RequestManegerForm.Designer.cs
+?   RequestManegerForm.resx
+?   RequestsComplaint.cs
+?   RequestsComplaints.cs
+?   Room.cs
+?   Rooms.cs
+?   RoomsManagement.cs
+?   RoomsManagement.Designer.cs
+?   RoomsManagement.resx
+?   SignInForm.cs
+?   SignInForm.Designer.cs
+?   SignInForm.resx
+?   SignUpForm.cs
+?   SignUpForm.Designer.cs
+?   SignUpForm.resx
+?   Student.cs
+?   StudentForm.cs
+?   StudentForm.Designer.cs
+?   StudentForm.resx
+?   StudentHousingDB.mdf
+?   StudentHousingDB_log.ldf
+?   StudentHousingMangemnt.csproj
+?   StudentHousingMangemnt.csproj.user
+?   Students.cs
+?   StudentsForm.cs
+?   StudentsForm.Designer.cs
+?   StudentsForm.resx
+?   
+????bin
+?   ????Debug
+?   ?       EntityFramework.dll
+?   ?       EntityFramework.SqlServer.dll
+?   ?       EntityFramework.SqlServer.xml
+?   ?       EntityFramework.xml
+?   ?       StudentHousingDB.mdf
+?   ?       StudentHousingDB_log.ldf
+?   ?       StudentHousingMangemnt.exe
+?   ?       StudentHousingMangemnt.exe.config
+?   ?       StudentHousingMangemnt.pdb
+?   ?       
+?   ????Release
+????obj
+?   ????Debug
+?       ?   DesignTimeResolveAssemblyReferences.cache
+?       ?   DesignTimeResolveAssemblyReferencesInput.cache
+?       ?   StudentHousingMangemnt.Buildings_Management.resources
+?       ?   StudentHousingMangemnt.csproj.CopyComplete
+?       ?   StudentHousingMangemnt.csproj.FileListAbsolute.txt
+?       ?   StudentHousingMangemnt.csproj.GenerateResource.cache
+?       ?   StudentHousingMangemnt.csprojAssemblyReference.cache
+?       ?   StudentHousingMangemnt.DashboardForm.resources
+?       ?   StudentHousingMangemnt.EmployeeForm.resources
+?       ?   StudentHousingMangemnt.exe
+?       ?   StudentHousingMangemnt.FinancialTransactionsForm.resources
+?       ?   StudentHousingMangemnt.pdb
+?       ?   StudentHousingMangemnt.Properties.Resources.resources
+?       ?   StudentHousingMangemnt.ReportsForm.resources
+?       ?   StudentHousingMangemnt.RequestForm.resources
+?       ?   StudentHousingMangemnt.RequestManegerForm.resources
+?       ?   StudentHousingMangemnt.RoomsManagement.resources
+?       ?   StudentHousingMangemnt.SignInForm.resources
+?       ?   StudentHousingMangemnt.SignUpForm.resources
+?       ?   StudentHousingMangemnt.StudentForm.resources
+?       ?   StudentHousingMangemnt.StudentsForm.resources
+?       ?   
+?       ????edmxResourcesToEmbed
+?       ?       Model1.csdl
+?       ?       Model1.msl
+?       ?       Model1.ssdl
+?       ?       
+?       ????TempPE
+?               DataSet1.Designer.cs.dll
+?               Model1.Context.cs.dll
+?               Model1.cs.dll
+?               Model1.Designer.cs.dll
+?               
+????Properties
+        AssemblyInfo.cs
+        Resources.Designer.cs
+        Resources.resx
+        Settings.Designer.cs
+        Settings.settings
+        
